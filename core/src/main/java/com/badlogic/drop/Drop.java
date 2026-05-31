@@ -16,11 +16,9 @@ public class Drop extends Game {
 
     public void create() {
         batch = new SpriteBatch();
-        // use libGDX's default font
         font = new BitmapFont();
         viewport = new FitViewport(8, 5);
 
-        //font has 15pt, but we need to scale it to our viewport by ratio of viewport height to screen height
         font.setUseIntegerPositions(false);
         font.getData().setScale(viewport.getWorldHeight() / Gdx.graphics.getHeight());
 
@@ -28,7 +26,7 @@ public class Drop extends Game {
     }
 
     public void render() {
-        super.render(); // important!
+        super.render();
     }
 
     public void dispose() {
